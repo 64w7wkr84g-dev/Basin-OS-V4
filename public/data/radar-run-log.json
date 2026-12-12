@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:34:16.520Z",
+  "generatedAt": "2026-12-12T06:31:11.755Z",
   "stats": {
     "totalFound": 131,
     "activeVisible": 131,
@@ -25,7 +25,7 @@
     "braveFailures": 650,
     "rssFailures": 0,
     "npiFailures": 0,
-    "firstBraveError": "Brave 402: {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"943fa940-2a91-4d06-a06d-594965493740\",\"status\":402,\"detail\":\"Usage limit exceeded.\",\"meta\":{\"plan\":\"Search\",\"usage_limit_type\":\"monthly\",\"current_spend\":5.0,\"usage_limit\":5.0,\"component\":\"api\"},\"code\":\"USAGE_LIMIT_EXCEEDED\"},\"time\":1796970815}",
+    "firstBraveError": "Brave 402: {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a1d596f2-a82f-4cc3-a4ad-310761f53524\",\"status\":402,\"detail\":\"Usage limit exceeded.\",\"meta\":{\"plan\":\"Search\",\"usage_limit_type\":\"monthly\",\"current_spend\":5.0,\"usage_limit\":5.0,\"component\":\"api\"},\"code\":\"USAGE_LIMIT_EXCEEDED\"},\"time\":1797057039}",
     "firstGroqError": "Groq 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}",
     "firstRssError": "",
     "firstNpiError": "",
