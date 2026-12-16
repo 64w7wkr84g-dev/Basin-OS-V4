@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:32:23.306Z",
+  "generatedAt": "2026-12-16T21:42:30.337Z",
   "stats": {
     "totalFound": 130,
     "activeVisible": 130,
@@ -10,7 +10,7 @@
     "research": 59,
     "skipped": 0,
     "npiCollected": 59,
-    "rssCollected": 81,
+    "rssCollected": 80,
     "linkedinDiscoveryCollected": 0,
     "cpaCollected": 0,
     "emailFound": 0,
@@ -25,7 +25,7 @@
     "braveFailures": 650,
     "rssFailures": 0,
     "npiFailures": 0,
-    "firstBraveError": "Brave 402: {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b7421c6c-2d39-4697-b725-29f3fefe459d\",\"status\":402,\"detail\":\"Usage limit exceeded.\",\"meta\":{\"plan\":\"Search\",\"usage_limit_type\":\"monthly\",\"current_spend\":5.0,\"usage_limit\":5.0,\"component\":\"api\"},\"code\":\"USAGE_LIMIT_EXCEEDED\"},\"time\":1797402693}",
+    "firstBraveError": "Brave 402: {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"2f24dd0a-76f9-4b12-a235-6339261e9212\",\"status\":402,\"detail\":\"Usage limit exceeded.\",\"meta\":{\"plan\":\"Search\",\"usage_limit_type\":\"monthly\",\"current_spend\":5.0,\"usage_limit\":5.0,\"component\":\"api\"},\"code\":\"USAGE_LIMIT_EXCEEDED\"},\"time\":1797457298}",
     "firstGroqError": "Groq 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}",
     "firstRssError": "",
     "firstNpiError": "",
